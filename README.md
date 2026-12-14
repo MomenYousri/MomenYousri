@@ -21,7 +21,7 @@ to my personal GitHub profile!
 
 <br/>
 
-</details>
+<div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=momenyousry&style=flat&color=orange&label=PROFILE+VIEWS)
 
