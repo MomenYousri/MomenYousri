@@ -1,3 +1,9 @@
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=220&section=header&text=Momen%20Yousri&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Machine%20Learning%20Engineer%20%7C%20Embedded%20Systems%20%7C%20UI%2FUX%20Designer&descAlignY=60&descSize=18" alt="header" />
+
+<img src="https://github.com/fnky/fnky/raw/fnky/img/welcome-fire.gif" alt="Welcome" width="400">
 <div align="center">
 <img src="https://github.com/fnky/fnky/raw/fnky/img/fan-1.gif" alt="Fan" align="center">
 </div>
@@ -9,12 +15,6 @@
 <div align="center">
 to my personal GitHub profile!
 </div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=220&section=header&text=Momen%20Yousri&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Machine%20Learning%20Engineer%20%7C%20Embedded%20Systems%20%7C%20UI%2FUX%20Designer&descAlignY=60&descSize=18" alt="header" />
-
-<img src="https://github.com/fnky/fnky/raw/fnky/img/welcome-fire.gif" alt="Welcome" width="400">
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=4F46E5&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Momen+%F0%9F%91%8B;Machine+Learning+Engineer+%F0%9F%A4%96;Building+LLM-powered+tools+with+LangChain+%F0%9F%A7%A0;Embedded+Systems+%26+Hardware+Integration+%F0%9F%94%8C;UI%2FUX+Designer+%F0%9F%8E%A8" alt="Typing SVG" />
