@@ -57,6 +57,13 @@ A notebook that reads a CV (PDF, DOCX or TXT) and converts it into a **clean, va
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-4F46E5?style=for-the-badge)
+![Vector Search](https://img.shields.io/badge/Vector_Search-06B6D4?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+![Embeddings](https://img.shields.io/badge/Embeddings-10B981?style=for-the-badge)
 
 [👉 View the project](https://github.com/momenyousry/hr-candidate-parser)
 
