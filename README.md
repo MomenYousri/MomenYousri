@@ -74,6 +74,7 @@ A notebook that reads a CV (PDF, DOCX or TXT) and converts it into a **clean, va
 |---|---|
 | 🧪 **Machine Learning for Data Analysis** | National Telecommunication Institute (NTI) · Nov 2025 – Dec 2025 |
 | 🎓 **B.Eng. in Computer Engineering** | High Institute of Engineering and Technology, El Behira (BHI) · 2026 |
+| 🎓 **TIPS Hendawi** | RAG & LLMs & GEN AI Internship · NOV 2026 - JAN 2027|
 
 ---
 
