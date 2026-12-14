@@ -115,8 +115,8 @@ A notebook that reads a CV (PDF, DOCX or TXT) and converts it into a **clean, va
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=momenyousry&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=momenyousry&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MomenYousri&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MomenYousri&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
 
