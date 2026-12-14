@@ -33,7 +33,7 @@ to my personal GitHub profile!
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Engineering graduate (class of 2026) from the **High Institute of Engineering and Technology, El Behira (BHI)**
+- 🎓 Computer Engineering graduate from **(BHI)**
 - 🤖 Passionate about **Machine Learning, Data Analysis & AI**
 - 🧠 Currently exploring **LLMs, LangChain and Hugging Face** to build real, useful tools
 - 🔌 Experienced with **Embedded Systems & Hardware Integration**
