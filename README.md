@@ -21,7 +21,11 @@ to my personal GitHub profile!
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=momenyousry&style=for-the-badge&color=4F46E5&label=PROFILE+VIEWS)
+</details>
+
+![Profile Views](https://komarev.com/ghpvc/?username=momenyousry&style=flat&color=orange&label=PROFILE+VIEWS)
+
+
 
 </div>
 
